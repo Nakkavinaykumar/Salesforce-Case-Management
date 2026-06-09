@@ -22,6 +22,7 @@ public with sharing class OrderTriggerHandler {
             System.enqueueJob(
                 new OrderSyncQueueable(
                     orderIds
+       System.debug("orderIds"+orderIds);
                 )
             );
         }
